@@ -13,4 +13,4 @@ jobs:
       - name: Validate wrapper wiring
         shell: bash
         run: |
-          rg -n "aws-actions/configure-aws-credentials@v6.0.0" action.yml
+          rg -n "aws-actions/configure-aws-credentials@v6.3.1" action.yml
