@@ -1,6 +1,6 @@
-# p6m7g8-actions/aws-credentials
+# p6m7g8-actions/p6-aws-setup
 
-- [p6m7g8-actions/aws-credentials](#p6m7g8-actionsaws-credentials)
+- [p6m7g8-actions/p6-aws-setup](#p6m7g8-actionsp6-aws-setup)
   - [Usage](#usage)
 
 ## Usage
